@@ -1,0 +1,7 @@
+[project]
+name = "rag-chatbot-hr-workflow"
+version = "0.1.0"
+description = "RAG chatbot for HR employee handbook Q&A"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
